@@ -48,7 +48,15 @@ geometry — the repository ships only source code, ~41 KB):
 |---|---|---|---|
 | Practice (kit) | **711,750** | 18.6 | 16 19 16 20 17 20 20 19 20 19 |
 | Generated set A | **733,167** | 18.8 | 19 18 19 19 18 19 20 19 18 19 |
+| Generated set B | **787,300** | 18.1 | 19 19 19 20 20 15 17 16 17 19 |
+| Generated set C | **741,534** | 18.4 | 19 18 19 16 20 17 18 19 19 19 |
+| Generated set D | **750,304** | 18.1 | 19 21 16 16 18 18 18 16 20 19 |
+| s1 / s2 / s3 | **753,059 / 704,964 / 725,623** | 18.1 / 19.2 / 18.9 | — |
+| **Mean over 8 sets** | **738,463** | **18.5** | — |
 | House baseline (two-phase 1.0.0) | 564,967 | ~21–22 | — |
+
+Every set passed=1 with all 10 cubes answered; two runs on practice write
+byte-identical output (deterministic).
 
 ## What was tried (ablations, practice set)
 
